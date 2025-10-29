@@ -3,7 +3,7 @@
 source 'https://rubygems.org'
 
 gem 'puma', '>= 5.0'
-gem 'rails', '~> 8.0.0'
+gem 'rails', '~> 8.1.1'
 gem 'sqlite3', '>= 1.4'
 
 # Optional, used or pagination
